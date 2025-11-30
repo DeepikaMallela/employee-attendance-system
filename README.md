@@ -1,3 +1,9 @@
+## Details
+
+Name: Deepika Mallela  
+College Name: Srinivasa Ramanujan Institute of Technology, Ananthapuramu  
+Contact Number: 7396030682
+
 # Employee Attendance System
 
 Full-stack Employee Attendance System (TAP Academy Assignment).
